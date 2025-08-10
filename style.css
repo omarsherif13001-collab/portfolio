@@ -1,0 +1,136 @@
+:root {
+  --main-blue: #3c65c0;
+  --light-gray: #f0f0f0;
+  --dark-overlay: rgba(0, 0, 0, 0.6);
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-size: cover;
+  margin: 0;
+  padding: 0;
+  color: #fff;
+}
+
+
+header {
+  background: rgba(0, 0, 0, 0.8);
+  padding: 20px 0;
+}
+
+.navbar {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  transition: color 0.3s;
+}
+
+.navbar a:hover {
+  color: #00bcd4;
+}
+
+section {
+  padding: 60px 20px;
+  text-align: center;
+  background: var(--dark-overlay);
+  margin: 30px;
+  border-radius: 12px;
+}
+
+h1 {
+  font-size: 42px;
+  margin-bottom: 20px;
+}
+
+i {
+  font-size: 30px;
+  margin: 10px;
+  color: #ccc;
+  transition: color 0.3s;
+}
+
+i:hover {
+  color: #00bcd4;
+}
+
+.skills-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 30px;
+}
+
+.skills-section h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+  color: #00bcd4;
+}
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.skill-box {
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 15px 25px;
+  border-radius: 10px;
+  font-size: 18px;
+  color: #fff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  transition: background 0.3s;
+}
+
+.skill-box:hover {
+  background-color: #00bcd4;
+  color: #000;
+}
+
+.projects {
+  background-color: var(--main-blue)rgb(57, 79, 203);
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.project-list {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.project1 {
+  background-color: #c1bfb5;
+  color: #000000;
+  border-radius: 10px;
+  padding: 20px;
+  width: 250px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease;
+}
+
+.project1:hover {
+  transform: scale(1.05);
+}
+.footer {
+  background-color: rgba(0, 0, 0, 0.85);
+  text-align: center;
+  color: #ccc;
+  padding: 20px;
+  font-size: 16px;
+  margin-top: 40px;
+  border-top: 1px solid #444;
+}
+
+.footer p {
+  margin: 0;
+  color: #aaa;
+}
